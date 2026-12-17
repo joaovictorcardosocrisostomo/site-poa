@@ -1,3 +1,12 @@
 {
-  "cleanUrls": true
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/croma.html", "destination": "/croma", "permanent": true },
+    { "source": "/labpoa.html", "destination": "/labpoa", "permanent": true },
+    { "source": "/lat.html", "destination": "/lat", "permanent": true },
+    { "source": "/lanagua.html", "destination": "/lanagua", "permanent": true },
+    { "source": "/labitech.html", "destination": "/labitech", "permanent": true },
+    { "source": "/noticias.html", "destination": "/noticias", "permanent": true },
+    { "source": "/equipe.html", "destination": "/equipe", "permanent": true }
+  ]
 }
